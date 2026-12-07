@@ -1,0 +1,26 @@
+{
+  "archive": "thread-mask-pairs-1fps.zip",
+  "archive_sha256": "83cfa80c8327ae0afa0aeb65310fcd468c8966def3ad8023d998f5c04f90d3b6",
+  "archive_bytes": 43296129,
+  "status": "unreviewed_segmentation_proposals_not_validated_ground_truth",
+  "sample_interval_seconds": 1,
+  "rgb_frame_count": 191,
+  "binary_mask_count": 191,
+  "native_resolution_preserved": true,
+  "mask_values": {
+    "0": "unmarked; not confirmed background",
+    "255": "proposed visible ligation thread"
+  },
+  "masks_by_source": {
+    "440480e8": 77,
+    "48650736": 98,
+    "834b64b6": 16
+  },
+  "known_false_positive_excluded": {
+    "source": "834b64b6",
+    "sample_second": 3,
+    "source_frame_index": 90
+  },
+  "exhaustive_video_annotation": false,
+  "requires_boundary_and_target_review_before_training": true
+}

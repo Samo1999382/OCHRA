@@ -3,3 +3,28 @@ dist/
 .qa/
 videos/
 *.log
+
+# Local development and annotation working files
+.vite/
+.worktrees/
+.models/
+.tools/
+.wheels/
+.venv*/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+/annotation-data/
+/tools/segmentation/
+/.annotation-review/
+/label-studio-media/
+/annotation_dataset/
+/annotation_dataset.zip
+/Ladd_Procedure_*.mp4
+/Lap_Appendectomy_*.mp4
+/Laparoscopic_Appendectomy_*.mp4
+
+# Extract the shared dataset locally without committing a second copy
+/datasets/ligation-thread-masks/extracted/
