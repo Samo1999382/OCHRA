@@ -1,0 +1,3048 @@
+[
+  {
+    "id": 1,
+    "annotations": [
+      {
+        "id": 1,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 84,
+                  "end": 1055
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "phase1",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1056,
+                  "end": 6281
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "phase2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 6282,
+                  "end": 8891
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "phase3",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-23T21:36:49.180887Z",
+        "updated_at": "2026-11-23T21:44:51.794222Z",
+        "draft_created_at": "2026-11-23T21:16:57.320395Z",
+        "lead_time": 822.265,
+        "prediction": {},
+        "result_count": 3,
+        "unique_id": "3db72762-0805-4dea-801c-4cf405598eb0",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 1,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "834b64b6-Lap_Appendectomy_Retrocecal_from_7m05_to_end.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Lap_Appendectomy_Retrocecal_from_7m05_to_end.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_Retrocecal_from_7m05_to_end.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-23T20:16:32.613539Z",
+    "updated_at": "2026-11-23T21:44:51.957229Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-1-at-2026-11-25-20-39-fce83ca9:task-1:row-0",
+    "source_provenance": {
+      "source_json": "project-1-at-2026-11-25-20-39-fce83ca9.json",
+      "source_row_index": 0,
+      "source_sha256": "b5e2d239bca77732368f02ac57cb1ca187cfa0c4b181dbc6441462f2944454c3",
+      "original_video_url": "/data/upload/1/834b64b6-Lap_Appendectomy_Retrocecal_from_7m05_to_end.mp4",
+      "original_file_upload": "834b64b6-Lap_Appendectomy_Retrocecal_from_7m05_to_end.mp4",
+      "filename_evidence": {
+        "file_upload": "Lap_Appendectomy_Retrocecal_from_7m05_to_end.mp4",
+        "video_url": "Lap_Appendectomy_Retrocecal_from_7m05_to_end.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1JoHYR4Rlv5JIzEhGqx-vypLr9czm8bxb",
+      "filename": "Lap_Appendectomy_Retrocecal_from_7m05_to_end.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 238413250,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_Retrocecal_from_7m05_to_end.mp4",
+      "web_url": "https://drive.google.com/file/d/1JoHYR4Rlv5JIzEhGqx-vypLr9czm8bxb/view"
+    }
+  },
+  {
+    "id": 2,
+    "annotations": [
+      {
+        "id": 2,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 426,
+                  "end": 2219
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "t2p2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2220,
+                  "end": 2753
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "t2p3",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-23T22:21:48.150193Z",
+        "updated_at": "2026-11-23T22:23:07.232756Z",
+        "draft_created_at": "2026-11-23T22:15:57.877297Z",
+        "lead_time": 3.838,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "c4039d20-fec7-4a2b-bd70-b84056de5e63",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 2,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "440480e8-Ladd_Procedure_clip_8_to_10min.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Ladd_Procedure_clip_8_to_10min.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Ladd_Procedure_clip_8_to_10min.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-23T22:13:15.986237Z",
+    "updated_at": "2026-11-23T22:23:07.333139Z",
+    "allow_skip": true,
+    "inner_id": 2,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-1-at-2026-11-25-20-39-fce83ca9:task-2:row-1",
+    "source_provenance": {
+      "source_json": "project-1-at-2026-11-25-20-39-fce83ca9.json",
+      "source_row_index": 1,
+      "source_sha256": "b5e2d239bca77732368f02ac57cb1ca187cfa0c4b181dbc6441462f2944454c3",
+      "original_video_url": "/data/upload/1/440480e8-Ladd_Procedure_clip_8_to_10min.mp4",
+      "original_file_upload": "440480e8-Ladd_Procedure_clip_8_to_10min.mp4",
+      "filename_evidence": {
+        "file_upload": "Ladd_Procedure_clip_8_to_10min.mp4",
+        "video_url": "Ladd_Procedure_clip_8_to_10min.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "11rU1-o0ntWTg1RCH4xgrG_Gcvq_5o8Tg",
+      "filename": "Ladd_Procedure_clip_8_to_10min.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 5929486,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Ladd_Procedure_clip_8_to_10min.mp4",
+      "web_url": "https://drive.google.com/file/d/11rU1-o0ntWTg1RCH4xgrG_Gcvq_5o8Tg/view"
+    }
+  },
+  {
+    "id": 3,
+    "annotations": [
+      {
+        "id": 3,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 539
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "t3p1",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 540,
+                  "end": 3059
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "t3p2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 3060,
+                  "end": 5291
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "t3p3",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 5292,
+                  "end": 6245
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "t3p4",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-24T21:40:02.724785Z",
+        "updated_at": "2026-11-24T21:40:02.724785Z",
+        "draft_created_at": "2026-11-24T21:22:05.839121Z",
+        "lead_time": 178.574,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "c0b99e09-2c9e-44b4-840f-9502229ea125",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 3,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "48650736-Laparoscopic_Appendectomy_Pediatric_from50s.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "New_OCHRA/Laparoscopic_Appendectomy_Pediatric_from50s.mp4",
+      "video_relative_path": "New_OCHRA/Laparoscopic_Appendectomy_Pediatric_from50s.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-24T21:11:13.611313Z",
+    "updated_at": "2026-11-24T21:40:02.783929Z",
+    "allow_skip": true,
+    "inner_id": 3,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-1-at-2026-11-25-20-39-fce83ca9:task-3:row-2",
+    "source_provenance": {
+      "source_json": "project-1-at-2026-11-25-20-39-fce83ca9.json",
+      "source_row_index": 2,
+      "source_sha256": "b5e2d239bca77732368f02ac57cb1ca187cfa0c4b181dbc6441462f2944454c3",
+      "original_video_url": "/data/upload/1/48650736-Laparoscopic_Appendectomy_Pediatric_from50s.mp4",
+      "original_file_upload": "48650736-Laparoscopic_Appendectomy_Pediatric_from50s.mp4",
+      "filename_evidence": {
+        "file_upload": "Laparoscopic_Appendectomy_Pediatric_from50s.mp4",
+        "video_url": "Laparoscopic_Appendectomy_Pediatric_from50s.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1OiFyWUOhH9kmDKylajNq4Tc5aJinSwNo",
+      "filename": "Laparoscopic_Appendectomy_Pediatric_from50s.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 159797080,
+      "root_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "parent_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "relative_path": "New_OCHRA/Laparoscopic_Appendectomy_Pediatric_from50s.mp4",
+      "web_url": "https://drive.google.com/file/d/1OiFyWUOhH9kmDKylajNq4Tc5aJinSwNo/view"
+    }
+  },
+  {
+    "id": 4,
+    "annotations": [
+      {
+        "id": 4,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 125
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "t4r1",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 233,
+                  "end": 1235
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "t4r2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2076,
+                  "end": 2369
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "t4r4",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2370,
+                  "end": 2789
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "t4r5",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-25T12:35:16.133623Z",
+        "updated_at": "2026-11-25T12:35:16.133623Z",
+        "draft_created_at": "2026-11-25T12:01:00.752658Z",
+        "lead_time": 506.60499999999996,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "e1745d25-d14f-4fb2-a023-b6a954611eb5",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 4,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "d7d7e9a1-Laparoscopic_Appendectomy_Situs_Inversus_from1m20s.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "New_OCHRA/Laparoscopic_Appendectomy_Situs_Inversus_from1m20s.mp4",
+      "video_relative_path": "New_OCHRA/Laparoscopic_Appendectomy_Situs_Inversus_from1m20s.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-25T11:58:21.920204Z",
+    "updated_at": "2026-11-25T12:35:16.211617Z",
+    "allow_skip": true,
+    "inner_id": 4,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-1-at-2026-11-25-20-39-fce83ca9:task-4:row-3",
+    "source_provenance": {
+      "source_json": "project-1-at-2026-11-25-20-39-fce83ca9.json",
+      "source_row_index": 3,
+      "source_sha256": "b5e2d239bca77732368f02ac57cb1ca187cfa0c4b181dbc6441462f2944454c3",
+      "original_video_url": "/data/upload/1/d7d7e9a1-Laparoscopic_Appendectomy_Situs_Inversus_from1m20s.mp4",
+      "original_file_upload": "d7d7e9a1-Laparoscopic_Appendectomy_Situs_Inversus_from1m20s.mp4",
+      "filename_evidence": {
+        "file_upload": "Laparoscopic_Appendectomy_Situs_Inversus_from1m20s.mp4",
+        "video_url": "Laparoscopic_Appendectomy_Situs_Inversus_from1m20s.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1FC18EHBGvayMDmPOAr6mGjDYaeTyKO_I",
+      "filename": "Laparoscopic_Appendectomy_Situs_Inversus_from1m20s.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 83226647,
+      "root_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "parent_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "relative_path": "New_OCHRA/Laparoscopic_Appendectomy_Situs_Inversus_from1m20s.mp4",
+      "web_url": "https://drive.google.com/file/d/1FC18EHBGvayMDmPOAr6mGjDYaeTyKO_I/view"
+    }
+  },
+  {
+    "id": 6,
+    "annotations": [
+      {
+        "id": 5,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 156,
+                  "end": 743
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "t6p1",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 744,
+                  "end": 11795
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "t6p2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 11796,
+                  "end": 14515
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "t6p3",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 15475,
+                  "end": 15953
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "t6p4",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 15062,
+                  "end": 15421
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "qUOWwwxfF2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-25T18:38:39.833375Z",
+        "updated_at": "2026-11-25T18:38:39.833375Z",
+        "draft_created_at": "2026-11-25T12:52:59.862821Z",
+        "lead_time": 2749.054,
+        "prediction": {},
+        "result_count": 5,
+        "unique_id": "906ffd52-6a57-4410-883a-5da05f5f1afd",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 6,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "New_OCHRA/Laparoscopic_Appendectomy_Pediatric_Patient.mp4",
+      "video_relative_path": "New_OCHRA/Laparoscopic_Appendectomy_Pediatric_Patient.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-25T12:48:11.511017Z",
+    "updated_at": "2026-11-25T18:38:39.924597Z",
+    "allow_skip": true,
+    "inner_id": 6,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-1-at-2026-11-25-20-39-fce83ca9:task-6:row-4",
+    "source_provenance": {
+      "source_json": "project-1-at-2026-11-25-20-39-fce83ca9.json",
+      "source_row_index": 4,
+      "source_sha256": "b5e2d239bca77732368f02ac57cb1ca187cfa0c4b181dbc6441462f2944454c3",
+      "original_video_url": "/data/local-files/?d=label-studio-media/Laparoscopic_Appendectomy_Pediatric_Patient.mp4",
+      "original_file_upload": null,
+      "filename_evidence": {
+        "video_url": "Laparoscopic_Appendectomy_Pediatric_Patient.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1FQdtlgUy0Aesea-EXOA4yPZsml9YW-za",
+      "filename": "Laparoscopic_Appendectomy_Pediatric_Patient.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 332326956,
+      "root_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "parent_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "relative_path": "New_OCHRA/Laparoscopic_Appendectomy_Pediatric_Patient.mp4",
+      "web_url": "https://drive.google.com/file/d/1FQdtlgUy0Aesea-EXOA4yPZsml9YW-za/view"
+    }
+  },
+  {
+    "id": 8,
+    "annotations": [
+      {
+        "id": 6,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 430
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "77yvHR_8Wh",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 431,
+                  "end": 578
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "UFA3O6CHwH",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 579,
+                  "end": 879
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "8ZrP0W9kiT",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-24T19:29:35.139231Z",
+        "updated_at": "2026-11-24T19:29:35.139231Z",
+        "draft_created_at": "2026-11-24T19:21:06.704705Z",
+        "lead_time": 678.693,
+        "prediction": {},
+        "result_count": 3,
+        "unique_id": "7e63d7b9-7e09-405c-b8e2-330dec8935de",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 8,
+        "project": 10,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "c4833232-Lap_Appendectomy_77_from_7m00_to_end.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Lap_Appendectomy_77_from_7m00_to_end.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_77_from_7m00_to_end.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-24T19:16:55.639969Z",
+    "updated_at": "2026-11-24T19:29:35.206118Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 10,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-10-at-2026-11-25-19-27-d73f3b38:task-8:row-0",
+    "source_provenance": {
+      "source_json": "project-10-at-2026-11-25-19-27-d73f3b38.json",
+      "source_row_index": 0,
+      "source_sha256": "6e51467c39fa0c5eb06831ad288fe9c7b674f076e6ab5a858ff6ce0cd11e5e5d",
+      "original_video_url": "/data/upload/10/c4833232-Lap_Appendectomy_77_from_7m00_to_end.mp4",
+      "original_file_upload": "c4833232-Lap_Appendectomy_77_from_7m00_to_end.mp4",
+      "filename_evidence": {
+        "file_upload": "Lap_Appendectomy_77_from_7m00_to_end.mp4",
+        "video_url": "Lap_Appendectomy_77_from_7m00_to_end.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1VQz8flIaUXan7Xid1VEZ8QnnEUTiXNY0",
+      "filename": "Lap_Appendectomy_77_from_7m00_to_end.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 3123848,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_77_from_7m00_to_end.mp4",
+      "web_url": "https://drive.google.com/file/d/1VQz8flIaUXan7Xid1VEZ8QnnEUTiXNY0/view"
+    }
+  },
+  {
+    "id": 9,
+    "annotations": [
+      {
+        "id": 7,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 643
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "-hILxFg27q",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 644,
+                  "end": 2022
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "WLL62Iscdk",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2023,
+                  "end": 6134
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "RpCgfjRdIH",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-24T21:33:19.962882Z",
+        "updated_at": "2026-11-24T21:33:19.962882Z",
+        "draft_created_at": "2026-11-24T20:07:16.931355Z",
+        "lead_time": 5642.802,
+        "prediction": {},
+        "result_count": 3,
+        "unique_id": "869b942d-afdb-42e4-9544-c153501d1e9a",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 9,
+        "project": 11,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "c460fa36-Chronic_Appendicitis_from_4m45_to_end.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Chronic_Appendicitis_from_4m45_to_end.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Chronic_Appendicitis_from_4m45_to_end.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-24T19:43:26.062764Z",
+    "updated_at": "2026-11-24T21:33:20.032670Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 11,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-11-at-2026-11-25-19-27-659d0eac:task-9:row-0",
+    "source_provenance": {
+      "source_json": "project-11-at-2026-11-25-19-27-659d0eac.json",
+      "source_row_index": 0,
+      "source_sha256": "c8f925738dd128eab385ef9c0928967048dce0fc0848bae935c731febaaed6af",
+      "original_video_url": "/data/upload/11/c460fa36-Chronic_Appendicitis_from_4m45_to_end.mp4",
+      "original_file_upload": "c460fa36-Chronic_Appendicitis_from_4m45_to_end.mp4",
+      "filename_evidence": {
+        "file_upload": "Chronic_Appendicitis_from_4m45_to_end.mp4",
+        "video_url": "Chronic_Appendicitis_from_4m45_to_end.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1p86yAvRHOt3DUgMnPN_6_MEBqy3BX7uj",
+      "filename": "Chronic_Appendicitis_from_4m45_to_end.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 165782683,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Chronic_Appendicitis_from_4m45_to_end.mp4",
+      "web_url": "https://drive.google.com/file/d/1p86yAvRHOt3DUgMnPN_6_MEBqy3BX7uj/view"
+    }
+  },
+  {
+    "id": 12,
+    "annotations": [
+      {
+        "id": 6,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 839
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "nHTpR-zaf4",
+            "from_name": "phase_labels",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 840,
+                  "end": 3792
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "Wolczsy83F",
+            "from_name": "phase_labels",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 3793,
+                  "end": 4832
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "9cs9K2ltRc",
+            "from_name": "phase_labels",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 4833,
+                  "end": 4974
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "04ay3k8b_b",
+            "from_name": "phase_labels",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-23T15:11:55.299629Z",
+        "updated_at": "2026-11-23T15:11:55.299666Z",
+        "draft_created_at": "2026-11-23T13:54:50.661640Z",
+        "lead_time": 4990.952,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "87d79357-2a2b-4a2a-9113-0cfb6154e96f",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 12,
+        "project": 11,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "3de53aae-Laparoscopic_Appendectomy_Appendicitis_13yo_girl_MEDtube.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_Appendicitis_13yo_girl_MEDtube.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_Appendicitis_13yo_girl_MEDtube.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-23T13:48:27.134923Z",
+    "updated_at": "2026-11-23T15:11:55.401073Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 11,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-11-team-label-names:task-12:row-0",
+    "source_provenance": {
+      "source_json": "project-11-team-label-names.json",
+      "source_row_index": 0,
+      "source_sha256": "8e4e8a565d3e57e0fdb8f54831677fd2c29141f4e6f9d45282616bdea9dd6ad9",
+      "original_video_url": "/data/upload/11/3de53aae-Laparoscopic_Appendectomy_Appendicitis_13yo_girl_MEDtube.mp4",
+      "original_file_upload": "3de53aae-Laparoscopic_Appendectomy_Appendicitis_13yo_girl_MEDtube.mp4",
+      "filename_evidence": {
+        "file_upload": "Laparoscopic_Appendectomy_Appendicitis_13yo_girl_MEDtube.mp4",
+        "video_url": "Laparoscopic_Appendectomy_Appendicitis_13yo_girl_MEDtube.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1lkicoOFBMeLdOtBHNciHFZxpBiw3Cw2q",
+      "filename": "Laparoscopic_Appendectomy_Appendicitis_13yo_girl_MEDtube.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 89856031,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_Appendicitis_13yo_girl_MEDtube.mp4",
+      "web_url": "https://drive.google.com/file/d/1lkicoOFBMeLdOtBHNciHFZxpBiw3Cw2q/view"
+    }
+  },
+  {
+    "id": 12,
+    "annotations": [
+      {
+        "id": 6,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 457,
+                  "end": 1430
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "WmtLeAvZAA",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1431,
+                  "end": 4770
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "jBOST0QnHY",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 4771,
+                  "end": 7222
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "ty31j0EcWl",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 7223,
+                  "end": 7590
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "Bh_XO9-FKu",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-23T15:49:05.162909Z",
+        "updated_at": "2026-11-23T15:49:05.162909Z",
+        "draft_created_at": "2026-11-23T15:05:00.190660Z",
+        "lead_time": 2717.71,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "b6ea1639-3a8c-4285-8246-837d87bb11f0",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 12,
+        "project": 12,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "cca07ba6-Laparoscopic_Appendectomy_for_Beginners_Step_by_Step_MEDtube.mp4",
+    "drafts": [
+      {
+        "id": 9,
+        "user": "mennamahmoud72005@gmail.com",
+        "created_username": "mennamahmoud72005@gmail.com, 1",
+        "created_ago": "2 hours, 19 minutes",
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 458,
+                  "end": 458
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "8UqtykLqQM",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "lead_time": 1231.559,
+        "was_postponed": false,
+        "import_id": null,
+        "created_at": "2026-11-23T13:31:11.541680Z",
+        "updated_at": "2026-11-23T13:51:13.424309Z",
+        "task": 12,
+        "annotation": null
+      }
+    ],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_for_Beginners_Step_by_Step_MEDtube.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_for_Beginners_Step_by_Step_MEDtube.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-23T12:16:37.420835Z",
+    "updated_at": "2026-11-23T15:49:05.390487Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 12,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-12-at-2026-11-23-17-50-41e68fb0:task-12:row-0",
+    "source_provenance": {
+      "source_json": "project-12-at-2026-11-23-17-50-41e68fb0.json",
+      "source_row_index": 0,
+      "source_sha256": "51ea30c2d60c6fd735134599a388c336b5605056d7f187037a43d646ecdc21d9",
+      "original_video_url": "/data/upload/12/cca07ba6-Laparoscopic_Appendectomy_for_Beginners_Step_by_Step_MEDtube.mp4",
+      "original_file_upload": "cca07ba6-Laparoscopic_Appendectomy_for_Beginners_Step_by_Step_MEDtube.mp4",
+      "filename_evidence": {
+        "file_upload": "Laparoscopic_Appendectomy_for_Beginners_Step_by_Step_MEDtube.mp4",
+        "video_url": "Laparoscopic_Appendectomy_for_Beginners_Step_by_Step_MEDtube.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1EjAfVZAFiLi7YPmvTh3rSeS7KtS1z10o",
+      "filename": "Laparoscopic_Appendectomy_for_Beginners_Step_by_Step_MEDtube.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 123234239,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_for_Beginners_Step_by_Step_MEDtube.mp4",
+      "web_url": "https://drive.google.com/file/d/1EjAfVZAFiLi7YPmvTh3rSeS7KtS1z10o/view"
+    }
+  },
+  {
+    "id": 13,
+    "annotations": [
+      {
+        "id": 7,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 779
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "Zej608ucg_",
+            "from_name": "phase_labels",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 780,
+                  "end": 3747
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "R35GZxOk3N",
+            "from_name": "phase_labels",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 3748,
+                  "end": 5691
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "FtEQ8YjpNT",
+            "from_name": "phase_labels",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 5692,
+                  "end": 5973
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "JnlEw5Quh7",
+            "from_name": "phase_labels",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-23T20:42:31.504953Z",
+        "updated_at": "2026-11-23T20:42:31.504989Z",
+        "draft_created_at": "2026-11-23T19:54:22.761934Z",
+        "lead_time": 3075.914,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "e4c73a98-5a86-40f9-a02d-cc8c67a7de8d",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 13,
+        "project": 12,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "49d930bd-Laparoscopic_Appendectomy_03_Early_Appendicitis_10yo_MEDtube.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_03_Early_Appendicitis_10yo_MEDtube.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_03_Early_Appendicitis_10yo_MEDtube.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-23T19:50:57.914419Z",
+    "updated_at": "2026-11-23T20:42:31.599132Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 12,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-12-at-2026-11-23-22-42-23861da6:task-13:row-0",
+    "source_provenance": {
+      "source_json": "project-12-at-2026-11-23-22-42-23861da6.json",
+      "source_row_index": 0,
+      "source_sha256": "c3394d4e0b75e7c4d84193bfc738b51565b6fbc4b4ab042a1db4e835f6109a32",
+      "original_video_url": "/data/upload/12/49d930bd-Laparoscopic_Appendectomy_03_Early_Appendicitis_10yo_MEDtube.mp4",
+      "original_file_upload": "49d930bd-Laparoscopic_Appendectomy_03_Early_Appendicitis_10yo_MEDtube.mp4",
+      "filename_evidence": {
+        "file_upload": "Laparoscopic_Appendectomy_03_Early_Appendicitis_10yo_MEDtube.mp4",
+        "video_url": "Laparoscopic_Appendectomy_03_Early_Appendicitis_10yo_MEDtube.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1slqtnwnFHrJqGCXPLdtBkDMhB01TAoGk",
+      "filename": "Laparoscopic_Appendectomy_03_Early_Appendicitis_10yo_MEDtube.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 115026231,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_03_Early_Appendicitis_10yo_MEDtube.mp4",
+      "web_url": "https://drive.google.com/file/d/1slqtnwnFHrJqGCXPLdtBkDMhB01TAoGk/view"
+    }
+  },
+  {
+    "id": 14,
+    "annotations": [
+      {
+        "id": 8,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 180
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "HJJHYxIF-j",
+            "from_name": "phase_labels",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 181,
+                  "end": 3117
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "y647HI1jWg",
+            "from_name": "phase_labels",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 3118,
+                  "end": 3143
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "o9RxrmO3OL",
+            "from_name": "phase_labels",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-23T21:26:05.934818Z",
+        "updated_at": "2026-11-23T21:26:05.934852Z",
+        "draft_created_at": "2026-11-23T20:59:12.678328Z",
+        "lead_time": 2257.325,
+        "prediction": {},
+        "result_count": 3,
+        "unique_id": "cde444f3-c645-4040-8a61-cae884c7a2d2",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 14,
+        "project": 13,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "d8d11ac6-Lap_Appendicectomy_24431_from_1m10_to_end.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Lap_Appendicectomy_24431_from_1m10_to_end.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Lap_Appendicectomy_24431_from_1m10_to_end.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-23T20:48:18.127688Z",
+    "updated_at": "2026-11-23T21:26:06.027342Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 13,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-13-at-2026-11-23-23-26-a8a86a98:task-14:row-0",
+    "source_provenance": {
+      "source_json": "project-13-at-2026-11-23-23-26-a8a86a98.json",
+      "source_row_index": 0,
+      "source_sha256": "34dbca57307f6ed0583503bff82e9719aab37db7178ccc48597992ea96c3287a",
+      "original_video_url": "/data/upload/13/d8d11ac6-Lap_Appendicectomy_24431_from_1m10_to_end.mp4",
+      "original_file_upload": "d8d11ac6-Lap_Appendicectomy_24431_from_1m10_to_end.mp4",
+      "filename_evidence": {
+        "file_upload": "Lap_Appendicectomy_24431_from_1m10_to_end.mp4",
+        "video_url": "Lap_Appendicectomy_24431_from_1m10_to_end.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1d9Jcp3kufa6er8koyNPhMoNJ2esnwnG2",
+      "filename": "Lap_Appendicectomy_24431_from_1m10_to_end.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 55546870,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Lap_Appendicectomy_24431_from_1m10_to_end.mp4",
+      "web_url": "https://drive.google.com/file/d/1d9Jcp3kufa6er8koyNPhMoNJ2esnwnG2/view"
+    }
+  },
+  {
+    "id": 10,
+    "annotations": [
+      {
+        "id": 8,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 728,
+                  "end": 2035
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "wea2H7W3MI",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2036,
+                  "end": 5805
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "Xq2raioLor",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 5806,
+                  "end": 11949
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "98FkrsBnNs",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 11950,
+                  "end": 12128
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "oMW2hAjgGE",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-25T17:22:58.075126Z",
+        "updated_at": "2026-11-25T17:22:58.075126Z",
+        "draft_created_at": "2026-11-25T16:57:46.401010Z",
+        "lead_time": 2581.672,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "76040b08-c75d-4c01-b297-77502cdaf4c8",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 10,
+        "project": 14,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "656932d5-Laparoscopic_Stapler_Appendectomy.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "New_OCHRA/Laparoscopic_Stapler_Appendectomy.mp4",
+      "video_relative_path": "New_OCHRA/Laparoscopic_Stapler_Appendectomy.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-24T22:38:31.481973Z",
+    "updated_at": "2026-11-25T17:22:58.234779Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 14,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-14-at-2026-11-25-19-28-a8891d76:task-10:row-0",
+    "source_provenance": {
+      "source_json": "project-14-at-2026-11-25-19-28-a8891d76.json",
+      "source_row_index": 0,
+      "source_sha256": "32ea51e9afb78d90babd9cb92e51151f1b4e46598330e6ab42e76343c640de43",
+      "original_video_url": "/data/upload/14/656932d5-Laparoscopic_Stapler_Appendectomy.mp4",
+      "original_file_upload": "656932d5-Laparoscopic_Stapler_Appendectomy.mp4",
+      "filename_evidence": {
+        "file_upload": "Laparoscopic_Stapler_Appendectomy.mp4",
+        "video_url": "Laparoscopic_Stapler_Appendectomy.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1DVpccEiwY9VeWiE5sqeSay9KeAtAfl12",
+      "filename": "Laparoscopic_Stapler_Appendectomy.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 275728444,
+      "root_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "parent_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "relative_path": "New_OCHRA/Laparoscopic_Stapler_Appendectomy.mp4",
+      "web_url": "https://drive.google.com/file/d/1DVpccEiwY9VeWiE5sqeSay9KeAtAfl12/view"
+    }
+  },
+  {
+    "id": 15,
+    "annotations": [
+      {
+        "id": 8,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 249,
+                  "end": 437
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "Pa4gkA2y_o",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 438,
+                  "end": 1138
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "PGSAkb-cnF",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1139,
+                  "end": 2500
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "IkOWiaWAkk",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2501,
+                  "end": 3094
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "CSGk0i5f3J",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-23T20:04:06.063578Z",
+        "updated_at": "2026-11-23T20:04:06.063578Z",
+        "draft_created_at": "2026-11-23T19:50:41.288697Z",
+        "lead_time": 829.818,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "8f20da85-d49a-459c-b8d3-9ba0d80024e6",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 15,
+        "project": 17,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "d4bba5b0-Laparoscopic_Appendectomy_26832_MEDtube.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_26832_MEDtube.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_26832_MEDtube.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-23T19:50:12.785329Z",
+    "updated_at": "2026-11-23T20:04:06.233558Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 17,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-17-at-2026-11-23-22-04-60f633c6:task-15:row-0",
+    "source_provenance": {
+      "source_json": "project-17-at-2026-11-23-22-04-60f633c6.json",
+      "source_row_index": 0,
+      "source_sha256": "f9dc1bbf8d0c7db996f2d8603ace057b871d75394db9edd2430fd350cfba35c9",
+      "original_video_url": "/data/upload/17/d4bba5b0-Laparoscopic_Appendectomy_26832_MEDtube.mp4",
+      "original_file_upload": "d4bba5b0-Laparoscopic_Appendectomy_26832_MEDtube.mp4",
+      "filename_evidence": {
+        "file_upload": "Laparoscopic_Appendectomy_26832_MEDtube.mp4",
+        "video_url": "Laparoscopic_Appendectomy_26832_MEDtube.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1B2c3RPeOoScvh_hGgTU-8xxMlu_eFlmq",
+      "filename": "Laparoscopic_Appendectomy_26832_MEDtube.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 69427614,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Laparoscopic_Appendectomy_26832_MEDtube.mp4",
+      "web_url": "https://drive.google.com/file/d/1B2c3RPeOoScvh_hGgTU-8xxMlu_eFlmq/view"
+    }
+  },
+  {
+    "id": 17,
+    "annotations": [
+      {
+        "id": 10,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 525,
+                  "end": 1265
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "UiSYUHPCI3",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1266,
+                  "end": 5576
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "8xGzQBViLT",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 5577,
+                  "end": 6830
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "n6hwhJlJyi",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 6831,
+                  "end": 6939
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "AP41ItFUIb",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-24T22:33:43.184519Z",
+        "updated_at": "2026-11-24T22:33:43.184552Z",
+        "draft_created_at": "2026-11-24T22:04:45.627010Z",
+        "lead_time": 1798.519,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "06edd67c-fe01-4ece-a867-65e7581d4bbf",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 17,
+        "project": 17,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "fc6f3a5e-Laparoscopic_Appendectomy.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "New_OCHRA/Laparoscopic_Appendectomy.mp4",
+      "video_relative_path": "New_OCHRA/Laparoscopic_Appendectomy.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-24T22:03:34.165357Z",
+    "updated_at": "2026-11-24T22:33:43.264229Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 17,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-17-at-2026-11-25-00-33-bcfe6dea:task-17:row-0",
+    "source_provenance": {
+      "source_json": "project-17-at-2026-11-25-00-33-bcfe6dea.json",
+      "source_row_index": 0,
+      "source_sha256": "98e48e2b0fa50f2cc1633e71ea43f15c83a9a86b863136c996d7e143a0437901",
+      "original_video_url": "/data/upload/17/fc6f3a5e-Laparoscopic_Appendectomy.mp4",
+      "original_file_upload": "fc6f3a5e-Laparoscopic_Appendectomy.mp4",
+      "filename_evidence": {
+        "file_upload": "Laparoscopic_Appendectomy.mp4",
+        "video_url": "Laparoscopic_Appendectomy.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1-AjRNR-A7tpHxPisbixLmS20ypfnFUbT",
+      "filename": "Laparoscopic_Appendectomy.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 165013928,
+      "root_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "parent_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "relative_path": "New_OCHRA/Laparoscopic_Appendectomy.mp4",
+      "web_url": "https://drive.google.com/file/d/1-AjRNR-A7tpHxPisbixLmS20ypfnFUbT/view"
+    }
+  },
+  {
+    "id": 18,
+    "annotations": [
+      {
+        "id": 11,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 157,
+                  "end": 890
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "MAfIyjVYJp",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 891,
+                  "end": 1850
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "7Mp-wzBzR3",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1851,
+                  "end": 2920
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "nwyh6r8bWi",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2921,
+                  "end": 5310
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "I_vsxZJKzL",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-25T16:46:41.862957Z",
+        "updated_at": "2026-11-25T16:46:41.863010Z",
+        "draft_created_at": "2026-11-25T16:34:31.219818Z",
+        "lead_time": 774.477,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "516e93fc-3d87-46be-95ba-707e4653cd3b",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 18,
+        "project": 18,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "a0fbbfdd-Laparoscopic_Appendectomy_137.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "New_OCHRA/Laparoscopic_Appendectomy_137.mp4",
+      "video_relative_path": "New_OCHRA/Laparoscopic_Appendectomy_137.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-25T16:32:13.994572Z",
+    "updated_at": "2026-11-25T16:46:41.956640Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 18,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-18-at-2026-11-25-18-46-2b8d99aa:task-18:row-0",
+    "source_provenance": {
+      "source_json": "project-18-at-2026-11-25-18-46-2b8d99aa.json",
+      "source_row_index": 0,
+      "source_sha256": "aaed42a053f8ee24f81568fd8f3807769b7306ae647657e718bc417ff9c456a4",
+      "original_video_url": "/data/upload/18/a0fbbfdd-Laparoscopic_Appendectomy_137.mp4",
+      "original_file_upload": "a0fbbfdd-Laparoscopic_Appendectomy_137.mp4",
+      "filename_evidence": {
+        "file_upload": "Laparoscopic_Appendectomy_137.mp4",
+        "video_url": "Laparoscopic_Appendectomy_137.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1C1_EwGUv1ZGzesgfScleqjk-N1CiXy-P",
+      "filename": "Laparoscopic_Appendectomy_137.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 18236226,
+      "root_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "parent_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "relative_path": "New_OCHRA/Laparoscopic_Appendectomy_137.mp4",
+      "web_url": "https://drive.google.com/file/d/1C1_EwGUv1ZGzesgfScleqjk-N1CiXy-P/view"
+    }
+  },
+  {
+    "id": 17,
+    "annotations": [
+      {
+        "id": 10,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 278
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "PEdes7vP0F",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 279,
+                  "end": 960
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "azySmbWBer",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 961,
+                  "end": 2270
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "mj2BCr1XxB",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2271,
+                  "end": 3695
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "hsYsV2m72k",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-24T20:16:33.350596Z",
+        "updated_at": "2026-11-24T20:16:33.351594Z",
+        "draft_created_at": "2026-11-24T20:06:29.414545Z",
+        "lead_time": 644.287,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "2f26bd6b-d973-4da6-8ccd-c7c4877cf3f5",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 17,
+        "project": 19,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "5deb3776-Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_13462_from_2m35_to_end.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-24T20:05:42.851922Z",
+    "updated_at": "2026-11-24T20:16:33.608467Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 19,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-19-at-2026-11-24-22-16-a4b28662:task-17:row-0",
+    "source_provenance": {
+      "source_json": "project-19-at-2026-11-24-22-16-a4b28662.json",
+      "source_row_index": 0,
+      "source_sha256": "4e9317e5b4f3e3adb039c8833effc7a489ff2394ec0dac1cc26448d22d0a496a",
+      "original_video_url": "/data/upload/19/5deb3776-Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+      "original_file_upload": "5deb3776-Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+      "filename_evidence": {
+        "file_upload": "Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+        "video_url": "Lap_Appendectomy_13462_from_2m35_to_end.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1PrW4rSLhK0NeGbLTHBT1W8J3H1RmYhrV",
+      "filename": "Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 16700989,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+      "web_url": "https://drive.google.com/file/d/1PrW4rSLhK0NeGbLTHBT1W8J3H1RmYhrV/view"
+    }
+  },
+  {
+    "id": 18,
+    "annotations": [
+      {
+        "id": 11,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 415,
+                  "end": 950
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "CKVZLbcrvt",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 951,
+                  "end": 3094
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "IZZs0R5XsO",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 3095,
+                  "end": 6000
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "3FlS8fZRRA",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 6001,
+                  "end": 6660
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "sO6gbQRoRO",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-25T14:15:46.267976Z",
+        "updated_at": "2026-11-25T14:15:46.267976Z",
+        "draft_created_at": "2026-11-25T14:04:25.641775Z",
+        "lead_time": 1039.512,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "3d410e6f-1e93-4846-9578-b4a58e2f586c",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 18,
+        "project": 20,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "fe298d57-Laparoscopic_Appendectomy_19992.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "New_OCHRA/Laparoscopic_Appendectomy_19992.mp4",
+      "video_relative_path": "New_OCHRA/Laparoscopic_Appendectomy_19992.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-25T13:58:20.223343Z",
+    "updated_at": "2026-11-25T14:15:46.506353Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 20,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-20-at-2026-11-25-16-16-f05fd08a:task-18:row-0",
+    "source_provenance": {
+      "source_json": "project-20-at-2026-11-25-16-16-f05fd08a.json",
+      "source_row_index": 0,
+      "source_sha256": "178de9e6aa762ec8517cbc7762adbd9a8d9716d960733e894a6f2879797cd27b",
+      "original_video_url": "/data/upload/20/fe298d57-Laparoscopic_Appendectomy_19992.mp4",
+      "original_file_upload": "fe298d57-Laparoscopic_Appendectomy_19992.mp4",
+      "filename_evidence": {
+        "file_upload": "Laparoscopic_Appendectomy_19992.mp4",
+        "video_url": "Laparoscopic_Appendectomy_19992.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1nBzoJuCh-auWuhl2RxcnMcA36D9QP8L-",
+      "filename": "Laparoscopic_Appendectomy_19992.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 95748508,
+      "root_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "parent_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "relative_path": "New_OCHRA/Laparoscopic_Appendectomy_19992.mp4",
+      "web_url": "https://drive.google.com/file/d/1nBzoJuCh-auWuhl2RxcnMcA36D9QP8L-/view"
+    }
+  },
+  {
+    "id": 19,
+    "annotations": [
+      {
+        "id": 12,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 720,
+                  "end": 1000
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "YbSc6IoUOJ",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1001,
+                  "end": 3830
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "B11fDP4dIx",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 3831,
+                  "end": 6895
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "N7FVaVpxj-",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-25T14:48:01.904930Z",
+        "updated_at": "2026-11-25T14:48:01.904930Z",
+        "draft_created_at": "2026-11-25T14:35:38.543570Z",
+        "lead_time": 804.773,
+        "prediction": {},
+        "result_count": 3,
+        "unique_id": "1a961915-b9b0-4ba5-bd6b-9dc091b8c113",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 19,
+        "project": 21,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "37d2273b-Laparoscopic_Appendectomy_Base_Stapling.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "New_OCHRA/Laparoscopic_Appendectomy_Base_Stapling.mp4",
+      "video_relative_path": "New_OCHRA/Laparoscopic_Appendectomy_Base_Stapling.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-25T14:34:27.655833Z",
+    "updated_at": "2026-11-25T14:48:02.130274Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 21,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-21-at-2026-11-25-16-48-c02eda3f:task-19:row-0",
+    "source_provenance": {
+      "source_json": "project-21-at-2026-11-25-16-48-c02eda3f.json",
+      "source_row_index": 0,
+      "source_sha256": "41a8cd83db79489e16790767d59ee4db7831d79e40239989522edb6e3ab4e9ca",
+      "original_video_url": "/data/upload/21/37d2273b-Laparoscopic_Appendectomy_Base_Stapling.mp4",
+      "original_file_upload": "37d2273b-Laparoscopic_Appendectomy_Base_Stapling.mp4",
+      "filename_evidence": {
+        "file_upload": "Laparoscopic_Appendectomy_Base_Stapling.mp4",
+        "video_url": "Laparoscopic_Appendectomy_Base_Stapling.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1Qlaq3S8wcB6tz_FfjtP8JAdwXr3f27b0",
+      "filename": "Laparoscopic_Appendectomy_Base_Stapling.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 158811435,
+      "root_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "parent_folder_id": "1Lts1FGl8RFfmtNuSCFtABvByQUvp3Umi",
+      "relative_path": "New_OCHRA/Laparoscopic_Appendectomy_Base_Stapling.mp4",
+      "web_url": "https://drive.google.com/file/d/1Qlaq3S8wcB6tz_FfjtP8JAdwXr3f27b0/view"
+    }
+  },
+  {
+    "id": 3,
+    "annotations": [
+      {
+        "id": 1,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 318,
+                  "end": 342
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "9GIn3YcAl8",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 343,
+                  "end": 1316
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "2awJa-yimw",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1317,
+                  "end": 2230
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "PQzCb0xD9O",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2231,
+                  "end": 2406
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "IbF9RBBTWC",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-23T21:44:36.664577Z",
+        "updated_at": "2026-11-23T21:44:36.664577Z",
+        "draft_created_at": "2026-11-23T21:16:07.886323Z",
+        "lead_time": 1586.849,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "bb1f9b9a-8c8a-4993-822c-0be675955500",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 3,
+        "project": 4,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "08ba3152-Lap_Appendectomy_20691_full.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Lap_Appendectomy_20691_full.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_20691_full.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-23T21:15:30.810883Z",
+    "updated_at": "2026-11-23T21:44:36.797755Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 4,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-4-at-2026-11-25-19-25-76b9de57:task-3:row-0",
+    "source_provenance": {
+      "source_json": "project-4-at-2026-11-25-19-25-76b9de57.json",
+      "source_row_index": 0,
+      "source_sha256": "67dc253897ba211960f52e07caf6b969d983be70c197dbd8051ea4a00387cf3e",
+      "original_video_url": "/data/upload/4/08ba3152-Lap_Appendectomy_20691_full.mp4",
+      "original_file_upload": "08ba3152-Lap_Appendectomy_20691_full.mp4",
+      "filename_evidence": {
+        "file_upload": "Lap_Appendectomy_20691_full.mp4",
+        "video_url": "Lap_Appendectomy_20691_full.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1XHn3255fsMy46cM5ID8FxjLQMwGVM-7Y",
+      "filename": "Lap_Appendectomy_20691_full.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 19583478,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_20691_full.mp4",
+      "web_url": "https://drive.google.com/file/d/1XHn3255fsMy46cM5ID8FxjLQMwGVM-7Y/view"
+    }
+  },
+  {
+    "id": 4,
+    "annotations": [
+      {
+        "id": 2,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 209,
+                  "end": 3162
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "iL9Gqktkg-",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-23T22:25:12.678716Z",
+        "updated_at": "2026-11-23T22:25:12.687081Z",
+        "draft_created_at": "2026-11-23T22:15:56.299540Z",
+        "lead_time": 1687.545,
+        "prediction": {},
+        "result_count": 1,
+        "unique_id": "1b3f9d4a-5421-43ae-8943-4d017dee218f",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 4,
+        "project": 6,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "8cb3a611-Lap_Appendectomy_Diathermy_clip_6m20_to_8m35.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Lap_Appendectomy_Diathermy_clip_6m20_to_8m35.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_Diathermy_clip_6m20_to_8m35.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-23T21:55:18.193280Z",
+    "updated_at": "2026-11-23T22:25:13.103512Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 6,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-6-at-2026-11-25-19-26-5a8aa4bd:task-4:row-0",
+    "source_provenance": {
+      "source_json": "project-6-at-2026-11-25-19-26-5a8aa4bd.json",
+      "source_row_index": 0,
+      "source_sha256": "d2a8e4ed37253cd75980013397c9a50e933440d31f291bd9915055f7f1445002",
+      "original_video_url": "/data/upload/6/8cb3a611-Lap_Appendectomy_Diathermy_clip_6m20_to_8m35.mp4",
+      "original_file_upload": "8cb3a611-Lap_Appendectomy_Diathermy_clip_6m20_to_8m35.mp4",
+      "filename_evidence": {
+        "file_upload": "Lap_Appendectomy_Diathermy_clip_6m20_to_8m35.mp4",
+        "video_url": "Lap_Appendectomy_Diathermy_clip_6m20_to_8m35.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1UtF9S-_4ggHWpiaG7i3_M3DJZ8vzhnc_",
+      "filename": "Lap_Appendectomy_Diathermy_clip_6m20_to_8m35.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 84781001,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_Diathermy_clip_6m20_to_8m35.mp4",
+      "web_url": "https://drive.google.com/file/d/1UtF9S-_4ggHWpiaG7i3_M3DJZ8vzhnc_/view"
+    }
+  },
+  {
+    "id": 5,
+    "annotations": [
+      {
+        "id": 3,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 1639
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "QyHl0Dnl4U",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1640,
+                  "end": 1751
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "h46xj9v0BC",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-24T17:17:02.641303Z",
+        "updated_at": "2026-11-24T17:17:02.641303Z",
+        "draft_created_at": "2026-11-24T17:05:12.660069Z",
+        "lead_time": 64273.499,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "1867dd68-feca-4c08-97ce-9b8097dbe2b3",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 5,
+        "project": 7,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "4582927d-Lap_Appendectomy_34253_from_3m30_to_end.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Lap_Appendectomy_34253_from_3m30_to_end.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_34253_from_3m30_to_end.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-23T23:25:46.016057Z",
+    "updated_at": "2026-11-24T17:17:02.740772Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 7,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-7-at-2026-11-25-19-27-f1ec1d71:task-5:row-0",
+    "source_provenance": {
+      "source_json": "project-7-at-2026-11-25-19-27-f1ec1d71.json",
+      "source_row_index": 0,
+      "source_sha256": "eb78646828b21d1ff981e8d446a605696353f82c34e61fb61d10b1b71f96b866",
+      "original_video_url": "/data/upload/7/4582927d-Lap_Appendectomy_34253_from_3m30_to_end.mp4",
+      "original_file_upload": "4582927d-Lap_Appendectomy_34253_from_3m30_to_end.mp4",
+      "filename_evidence": {
+        "file_upload": "Lap_Appendectomy_34253_from_3m30_to_end.mp4",
+        "video_url": "Lap_Appendectomy_34253_from_3m30_to_end.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1oczxFN8VfQIJAEHIFMEEsy-pcHNpJ88N",
+      "filename": "Lap_Appendectomy_34253_from_3m30_to_end.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 49927709,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_34253_from_3m30_to_end.mp4",
+      "web_url": "https://drive.google.com/file/d/1oczxFN8VfQIJAEHIFMEEsy-pcHNpJ88N/view"
+    }
+  },
+  {
+    "id": 7,
+    "annotations": [
+      {
+        "id": 5,
+        "completed_by": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 277
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Identification and Exposure"
+              ]
+            },
+            "id": "1WNiJNDHtH",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 278,
+                  "end": 968
+                }
+              ],
+              "timelinelabels": [
+                "Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "yX9k4dqcKn",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 969,
+                  "end": 2280
+                }
+              ],
+              "timelinelabels": [
+                "Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "W_NPazFK3K",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2281,
+                  "end": 3692
+                }
+              ],
+              "timelinelabels": [
+                "Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "ZfRadQcBem",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-24T19:13:26.884372Z",
+        "updated_at": "2026-11-24T19:48:10.493368Z",
+        "draft_created_at": "2026-11-24T18:58:15.027486Z",
+        "lead_time": 4041.104,
+        "prediction": {},
+        "result_count": 4,
+        "unique_id": "2a73db4e-0cc0-4f1b-be1b-26ef4bb064a9",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 7,
+        "project": 9,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "e21d550c-Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "video_url": "MedTube_Appendectomy_Videos/Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+      "video_relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_13462_from_2m35_to_end.mp4"
+    },
+    "meta": {},
+    "created_at": "2026-11-24T18:06:24.384252Z",
+    "updated_at": "2026-11-24T19:48:10.585154Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 9,
+    "updated_by": 1,
+    "comment_authors": [],
+    "dataset_uid": "project-9-at-2026-11-25-19-27-e136a4e5:task-7:row-0",
+    "source_provenance": {
+      "source_json": "project-9-at-2026-11-25-19-27-e136a4e5.json",
+      "source_row_index": 0,
+      "source_sha256": "7e448299b085838c2c3b9aea44cabe98574d8199b5dbd06981377e260ebe325e",
+      "original_video_url": "/data/upload/9/e21d550c-Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+      "original_file_upload": "e21d550c-Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+      "filename_evidence": {
+        "file_upload": "Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+        "video_url": "Lap_Appendectomy_13462_from_2m35_to_end.mp4"
+      }
+    },
+    "drive_video": {
+      "status": "matched",
+      "match_method": "exact_filename_after_label_studio_prefix_removal",
+      "file_id": "1PrW4rSLhK0NeGbLTHBT1W8J3H1RmYhrV",
+      "filename": "Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 16700989,
+      "root_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "parent_folder_id": "1PpOG6FJmrl6RQJisfgbNBpC0zK6Ajh9E",
+      "relative_path": "MedTube_Appendectomy_Videos/Lap_Appendectomy_13462_from_2m35_to_end.mp4",
+      "web_url": "https://drive.google.com/file/d/1PrW4rSLhK0NeGbLTHBT1W8J3H1RmYhrV/view"
+    }
+  }
+]
