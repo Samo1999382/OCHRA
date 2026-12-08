@@ -1,0 +1,25 @@
+model:
+  hidden_dim: 256
+  num_queries: 900
+  max_video_len: 64
+  lora_r: 8
+  lora_alpha: 16
+
+train:
+  batch_size: 4
+  lr: 1.0e-4
+  weight_decay: 0.01
+  epochs: 30
+  lambda_s: 1.0
+  lambda_e: 1.0
+  lambda_t: 1.0
+  lambda_box: 5.0
+  lambda_giou: 2.0
+
+data:
+  hcstvg_v1_root: "data/HC-STVG/v1"
+  hcstvg_v2_root: "data/HC-STVG/v2"
+  vidstg_root: "data/VidSTG"
+  fps: 5
+  max_frames: 64
+  image_size: 800
