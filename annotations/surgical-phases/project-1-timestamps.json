@@ -1,0 +1,441 @@
+[
+  {
+    "id": 1,
+    "data": {
+      "video_url": "/data/upload/1/834b64b6-Lap_Appendectomy_Retrocecal_from_7m05_to_end.mp4"
+    },
+    "annotations": [
+      {
+        "id": 1,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 84,
+                  "end": 1055
+                }
+              ],
+              "timelinelabels": [
+                "3. Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "phase1",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1056,
+                  "end": 6281
+                }
+              ],
+              "timelinelabels": [
+                "2. Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "phase2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 6282,
+                  "end": 8891
+                }
+              ],
+              "timelinelabels": [
+                "4. Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "phase3",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "created_at": "2026-11-23 21:36:49.180887",
+        "updated_at": "2026-11-23 21:44:51.794222",
+        "lead_time": 822.265,
+        "ground_truth": false
+      }
+    ],
+    "meta": {
+      "source_project_id": 1,
+      "video_key_normalized": true,
+      "review_status": "existing_annotations_exported_without_new_clinical_validation"
+    }
+  },
+  {
+    "id": 2,
+    "data": {
+      "video_url": "/data/upload/1/440480e8-Ladd_Procedure_clip_8_to_10min.mp4"
+    },
+    "annotations": [
+      {
+        "id": 2,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 426,
+                  "end": 2219
+                }
+              ],
+              "timelinelabels": [
+                "3. Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "t2p2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2220,
+                  "end": 2753
+                }
+              ],
+              "timelinelabels": [
+                "4. Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "t2p3",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "created_at": "2026-11-23 22:21:48.150193",
+        "updated_at": "2026-11-23 22:23:07.232756",
+        "lead_time": 3.838,
+        "ground_truth": false
+      }
+    ],
+    "meta": {
+      "source_project_id": 1,
+      "video_key_normalized": false,
+      "review_status": "existing_annotations_exported_without_new_clinical_validation"
+    }
+  },
+  {
+    "id": 3,
+    "data": {
+      "video_url": "/data/upload/1/48650736-Laparoscopic_Appendectomy_Pediatric_from50s.mp4"
+    },
+    "annotations": [
+      {
+        "id": 3,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 539
+                }
+              ],
+              "timelinelabels": [
+                "1. Appendix Identification and Exposure"
+              ]
+            },
+            "id": "t3p1",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 540,
+                  "end": 3059
+                }
+              ],
+              "timelinelabels": [
+                "2. Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "t3p2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 3060,
+                  "end": 5291
+                }
+              ],
+              "timelinelabels": [
+                "3. Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "t3p3",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 5292,
+                  "end": 6245
+                }
+              ],
+              "timelinelabels": [
+                "4. Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "t3p4",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "created_at": "2026-11-24 21:40:02.724785",
+        "updated_at": "2026-11-24 21:40:02.724785",
+        "lead_time": 178.574,
+        "ground_truth": false
+      }
+    ],
+    "meta": {
+      "source_project_id": 1,
+      "video_key_normalized": false,
+      "review_status": "existing_annotations_exported_without_new_clinical_validation"
+    }
+  },
+  {
+    "id": 4,
+    "data": {
+      "video_url": "/data/upload/1/d7d7e9a1-Laparoscopic_Appendectomy_Situs_Inversus_from1m20s.mp4"
+    },
+    "annotations": [
+      {
+        "id": 4,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 1,
+                  "end": 125
+                }
+              ],
+              "timelinelabels": [
+                "1. Appendix Identification and Exposure"
+              ]
+            },
+            "id": "t4r1",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 233,
+                  "end": 1235
+                }
+              ],
+              "timelinelabels": [
+                "2. Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "t4r2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2076,
+                  "end": 2369
+                }
+              ],
+              "timelinelabels": [
+                "3. Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "t4r4",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 2370,
+                  "end": 2789
+                }
+              ],
+              "timelinelabels": [
+                "4. Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "t4r5",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "created_at": "2026-11-25 12:35:16.133623",
+        "updated_at": "2026-11-25 12:35:16.133623",
+        "lead_time": 506.60499999999996,
+        "ground_truth": false
+      }
+    ],
+    "meta": {
+      "source_project_id": 1,
+      "video_key_normalized": false,
+      "review_status": "existing_annotations_exported_without_new_clinical_validation"
+    }
+  },
+  {
+    "id": 6,
+    "data": {
+      "video_url": "/data/local-files/?d=label-studio-media/Laparoscopic_Appendectomy_Pediatric_Patient.mp4"
+    },
+    "annotations": [
+      {
+        "id": 5,
+        "result": [
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 156,
+                  "end": 743
+                }
+              ],
+              "timelinelabels": [
+                "1. Appendix Identification and Exposure"
+              ]
+            },
+            "id": "t6p1",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 744,
+                  "end": 11795
+                }
+              ],
+              "timelinelabels": [
+                "2. Mesoappendix Dissection and Division"
+              ]
+            },
+            "id": "t6p2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 11796,
+                  "end": 14515
+                }
+              ],
+              "timelinelabels": [
+                "3. Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "t6p3",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 15475,
+                  "end": 15953
+                }
+              ],
+              "timelinelabels": [
+                "4. Specimen Retrieval and Final Inspection"
+              ]
+            },
+            "id": "t6p4",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "ranges": [
+                {
+                  "start": 15062,
+                  "end": 15421
+                }
+              ],
+              "timelinelabels": [
+                "3. Appendix Base Ligation and Transection"
+              ]
+            },
+            "id": "qUOWwwxfF2",
+            "from_name": "phases",
+            "to_name": "video",
+            "type": "timelinelabels",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "created_at": "2026-11-25 18:38:39.833375",
+        "updated_at": "2026-11-25 18:38:39.833375",
+        "lead_time": 2749.054,
+        "ground_truth": false
+      }
+    ],
+    "meta": {
+      "source_project_id": 1,
+      "video_key_normalized": false,
+      "review_status": "existing_annotations_exported_without_new_clinical_validation"
+    }
+  }
+]

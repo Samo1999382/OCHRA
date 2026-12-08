@@ -1,0 +1,12 @@
+<View>
+  <Header value="Laparoscopic Appendectomy - Surgical Phase Annotation" />
+
+  <Video name="video" value="$video_url" height="450" timelineHeight="150" />
+
+  <TimelineLabels name="phases" toName="video">
+    <Label value="1. Appendix Identification and Exposure" background="#3B82F6" />
+    <Label value="2. Mesoappendix Dissection and Division" background="#F59E0B" />
+    <Label value="3. Appendix Base Ligation and Transection" background="#8B5CF6" />
+    <Label value="4. Specimen Retrieval and Final Inspection" background="#10B981" />
+  </TimelineLabels>
+</View>
